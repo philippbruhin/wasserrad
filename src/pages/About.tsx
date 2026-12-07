@@ -142,6 +142,10 @@ export default function About() {
           Hauptwelle sowie sämtliche weiteren Schrauben, beispielsweise an den
           Schaufeln, kontrolliert und bei Bedarf nachgezogen.
         </li>
+        <li>
+          <strong>November 2026:</strong> An einzelnen Tagen wurde wieder das
+          Bachbett gemäht, weshalb der Bach weniger Wasser führte.
+        </li>
       </ul>
       <h3>Baupläne und weiterführende technische Details</h3>
       <p>

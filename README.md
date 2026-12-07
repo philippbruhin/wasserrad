@@ -258,6 +258,9 @@ Insgesamt war diese iterative Vorgehensweise äusserst hilfreich, da sie ermögl
 ![Vereistes Wasserrad](./docs/images/2026-01-06_wasserrad-vereist.jpeg)
 *Im Januar 2026 war es mehrere Tage hintereinander nachts bis zu −11 °C kalt, und auch tagsüber herrschten Minusgrade. Das Rad drehte sich in dieser Zeit weiterhin, das heruntertropfende Wasser gefror jedoch. Der Rundenzähler steht bei über 1,8 Millionen Umdrehungen.*
 
+![Ausgetrocknetes Bachbett im Dezember 2026](./docs/images/2026-12-06_Bachbett_ausgetrocknet.jpeg)
+*Im November 2026 wurde das Schilf am und im Bachbett gemäht, wofür der Bach trockengelegt wurde. Auch sonst führte er in dieser Zeit kaum Wasser, sodass das Bachbett ungewöhnlicherweise ganz austrocknete (Foto vom 6. Dezember 2026).*
+
 ## 3. Rundenzähler-Sensor
 
 Um die Drehzahl des Wasserrades zu messen, respektive um zu eruieren, ob der Mühlebach Wasser führt, wird ein LoRaWAN Sensor Node verwendet, an welchem ein Reed-Kontakt (kontaktloser, magnetischer Schalter) angeschlossen ist.

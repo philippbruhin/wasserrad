@@ -35,4 +35,5 @@ export const waterwheelMonthlyData: WaterwheelMonthlyData[] = [
   { value: 13295, date: new Date(2026, 7, 31) }, // August 2026
   { value: 2815, date: new Date(2026, 8, 30) }, // September 2026
   { value: 6439, date: new Date(2026, 9, 31) }, // October 2026
+  { value: 11347, date: new Date(2026, 10, 30) }, // November 2026
 ];
