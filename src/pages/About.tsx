@@ -143,8 +143,12 @@ export default function About() {
           Schaufeln, kontrolliert und bei Bedarf nachgezogen.
         </li>
         <li>
-          <strong>November 2026:</strong> An einzelnen Tagen wurde wieder das
-          Bachbett gemäht, weshalb der Bach weniger Wasser führte.
+          <strong>November und Dezember 2026:</strong> Der Bach führte kaum
+          Wasser und das Bachbett trocknete zeitweise ganz aus. Hauptgrund ist
+          der Um- und teilweise Neubau der Kantonsschule Ausserschwyz (KSA) in
+          Nuolen: Dabei wird auch die Brücke erneuert, weshalb dort kein Wasser
+          fliessen darf. Zudem wurde im November an einzelnen Tagen das Bachbett
+          gemäht.
         </li>
       </ul>
       <h3>Baupläne und weiterführende technische Details</h3>

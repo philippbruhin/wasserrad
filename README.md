@@ -259,7 +259,7 @@ Insgesamt war diese iterative Vorgehensweise äusserst hilfreich, da sie ermögl
 *Im Januar 2026 war es mehrere Tage hintereinander nachts bis zu −11 °C kalt, und auch tagsüber herrschten Minusgrade. Das Rad drehte sich in dieser Zeit weiterhin, das heruntertropfende Wasser gefror jedoch. Der Rundenzähler steht bei über 1,8 Millionen Umdrehungen.*
 
 ![Ausgetrocknetes Bachbett im Dezember 2026](./docs/images/2026-12-06_Bachbett_ausgetrocknet.jpeg)
-*Im November 2026 wurde das Schilf am und im Bachbett gemäht, wofür der Bach trockengelegt wurde. Auch sonst führte er in dieser Zeit kaum Wasser, sodass das Bachbett ungewöhnlicherweise ganz austrocknete (Foto vom 6. Dezember 2026).*
+*Ab November 2026 führte der Bach kaum Wasser, sodass das Bachbett ungewöhnlicherweise ganz austrocknete (Foto vom 6. Dezember 2026). Hauptgrund ist der Um- und teilweise Neubau der Kantonsschule Ausserschwyz (KSA) in Nuolen: Dabei wird auch die Brücke erneuert, weshalb dort kein Wasser fliessen darf. Zudem wurde im November das Schilf am und im Bachbett gemäht.*
 
 ## 3. Rundenzähler-Sensor
 
